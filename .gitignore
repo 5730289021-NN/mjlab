@@ -17,3 +17,7 @@ benchmark_results/
 # Documentation outputs.
 **/_build/*
 **/generated/*
+
+# HRP-5P model (fetched by scripts/tools/download_hrp5p.sh).
+src/mjlab/asset_zoo/robots/hrp5p/xmls/
+src/mjlab/asset_zoo/robots/hrp5p/meshes/

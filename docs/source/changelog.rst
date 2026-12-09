@@ -30,6 +30,11 @@ Added
   The velocity, manipulation and tracking runners now share this export path.
 - The Unitree G1 model limits ankle roll and pitch jointly, with fixed tendons that
   model the coupled mechanical stops of the push-rod ankle.
+- Added the AIST HRP-5P humanoid to the asset zoo, with
+  ``Mjlab-Velocity-Flat-HRP5P`` and ``Mjlab-Velocity-Rough-HRP5P`` velocity tracking
+  tasks. The model comes from the private ``isri-aist/hrp5p_mj_description``
+  repository and is not bundled: fetch it with
+  ``scripts/tools/download_hrp5p.sh``.
 
 Changed
 ^^^^^^^

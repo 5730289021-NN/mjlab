@@ -1,3 +1,9 @@
+from mjlab.asset_zoo.robots.hrp5p.hrp5p_constants import (
+  HRP5P_ACTION_SCALE as HRP5P_ACTION_SCALE,
+)
+from mjlab.asset_zoo.robots.hrp5p.hrp5p_constants import (
+  get_hrp5p_robot_cfg as get_hrp5p_robot_cfg,
+)
 from mjlab.asset_zoo.robots.i2rt_yam.yam_constants import (
   YAM_ACTION_SCALE as YAM_ACTION_SCALE,
 )
