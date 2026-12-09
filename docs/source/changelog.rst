@@ -35,6 +35,9 @@ Added
   tasks. The model comes from the private ``isri-aist/hrp5p_mj_description``
   repository and is not bundled: fetch it with
   ``scripts/tools/download_hrp5p.sh``.
+- Added ``scripts/tools/export_policy_npz.py`` to export the actor of a checkpoint
+  to a torch-free ``.npz``, and the HRP-5P flat policy exported with it to
+  ``policy/flat/v1``.
 
 Changed
 ^^^^^^^
